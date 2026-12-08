@@ -3,18 +3,18 @@
 #EXTINF:-1 group-title="Sports" tvg-logo="https://ibb.co/cXvgFrN0",T Sports
 https://tvex.easypecker.com/TSportsHD_nk_bdix/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.ibb.co/DRkS2c3/T-Sports.png",T Sports
-https://s1.itcnbd.live/Star.Sports.1.HD/index.m3u8?token=1945487e0926ccb3d038ed892ca3369f770d7539-157aa47a097117a0-1794348459-1794334059&remote=no_check_ip
+https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/bkx3GZx.png",LIVE TV
-https://s1.itcnbd.live/willow/index.m3u8?token=e265e79174f49fde9669e3ca64bacc453ac42a0c-17370b534b28eb10-1794348515-1794334115&remote=no_check_ip
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 
 
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.ibb.co/DRkS2c3/T-Sports.png",T Sports-2
-https://s1.itcnbd.live/starjalsha/index.m3u8?token=4ab00f71d057dd4670c0d6fa228bcdc495a6af30-5ced10d09b796665-1794348539-1794334139&remote=no_check_ip
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.ibb.co/DRkS2c3/T-Sports.png",T Sports-3
-https://s1.itcnbd.live/Zee-Bangla/index.m3u8?token=34d87bcbf8123c806d43964320d096f27bf104b1-23c85494c98b8f33-1794348560-1794334160&remote=no_check_ip
+https://tvsen5.aynaott.com/asdfadsf/index.m3u8
 
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.ibb.co/DRkS2c3/T-Sports.png",T Sports-4
-https://s1.itcnbd.live/Benxrta/index.m3u8?token=9160ed1f54b8ed4be7f43d28ba5c05a33cdd4fce-8fdf0437b6a23fa6-1794348582-1794334182&remote=no_check_ip
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.ibb.co/DRkS2c3/T-Sports.png",T Sports-5
 https://tvex.easypecker.com/SONY-SPORTS.5HD/index.m3u8
@@ -22,11 +22,13 @@ https://tvex.easypecker.com/SONY-SPORTS.5HD/index.m3u8
 
 
 #EXTINF:-1 tvg-name="Bein Sports Direct" group-title="FIFA World Cup 2026",Bein Sports Direct
-https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8
+https://tvex.easypecker.com/TSportsHD_nk_bdix/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Kc3mP7Qt/cbimage.png" group-title="FIFA",CH 3
 https://tvex.easypecker.com/A-SPORTS-HD/index.m3u8
 https://cdn-tt.pages.dev/ch1.m3u8
+
+https://tvex.easypecker.com/A-SPORTS-HD/index.m3u8
 
 
 
