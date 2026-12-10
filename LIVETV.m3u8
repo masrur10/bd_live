@@ -28,7 +28,7 @@ https://tvex.easypecker.com/TSportsHD_nk_bdix/index.m3u8
 https://tvex.easypecker.com/A-SPORTS-HD/index.m3u8
 https://cdn-tt.pages.dev/ch1.m3u8
 
-https://tvex.easypecker.com/A-SPORTS-HD/index.m3u8
+
 
 
 
@@ -50,10 +50,10 @@ https://tvex.easypecker.com/SONY-SPORTS.5HD/index.m3u8
 https://tvex.easypecker.com/SONY-SPORTS.5HD/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://example.com/logo5.png",চ্যানেল ৫
-https://stream.example.com/ch5/playlist.m3u8
+https://tvex.easypecker.com/A-SPORTS-HD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://example.com/logo6.png",চ্যানেল ৬
-https://stream.example.com/ch6/playlist.m3u8
+https://tvex.easypecker.com/A-SPORTS-HD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://example.com/logo7.png",চ্যানেল ৭
 https://stream.example.com/ch7/playlist.m3u8
