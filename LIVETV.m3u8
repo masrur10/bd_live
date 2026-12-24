@@ -4,7 +4,7 @@
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Qx3GZn6T/20240823_024117.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬",T Sports HD
 https://smartbox.digital/stream/BTV-HD/playlist.m3u8
 
-https://ibb.co.com/8nrtrpMV
+#EXTINF:-1 tvg-logo="https://ibb.co.com/8nrtrpMV" group-title="𝐒𝐩𝐨𝐫𝐭𝐬",cricket-gold
 https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Qx3GZn6T/20240823_024117.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬",T Sports HD (ALT)
